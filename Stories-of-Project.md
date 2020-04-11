@@ -1,5 +1,5 @@
 - The `User` ascesses/installs and yours informations (name, email, password) make be saved;
-- It should receive the lent `Item`, date of lending and `Friend`'s contact (email/whatsapp);
+- A Lending should receive the lent `Item`, date of lending and `Friend`'s contact (email/whatsapp);
 - Optionly, can be there the date of devolution combined;
 - If `Friend` have a account in system, it shoud be show on list how registered;
 - If a `User` already lent a `Item`, he do not need register again;
